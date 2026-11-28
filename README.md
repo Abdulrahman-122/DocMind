@@ -1,0 +1,3 @@
+- DocMind is an AI document assistant. Users upload PDFs and reports from the web or a mobile app, then chat with them,
+- and an LLM answers using their own documents (RAG)
+- <img width="1266" height="1286" alt="image" src="https://github.com/user-attachments/assets/c14192db-29f7-40ed-96d6-ea3fc0ff6a60" />
